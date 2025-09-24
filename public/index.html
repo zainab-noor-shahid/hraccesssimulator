@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HR Access Simulator</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:," />
+  <meta http-equiv="Cache-control" content="no-cache" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+</head>
+<body>
+  <div class="container">
+    <h1>HR Access Simulator</h1>
+    <section class="controls">
+      <div class="file-input">
+        <label for="fileInput">Load employees JSON (optional):</label>
+        <input id="fileInput" type="file" accept="application/json" />
+      </div>
+      <button id="simulateBtn">Simulate Access</button>
+      <button id="loadSampleBtn" class="secondary">Load Sample</button>
+    </section>
+
+    <section>
+      <h2>Employees</h2>
+      <textarea id="employeesText" rows="10" spellcheck="false" placeholder="Paste employees JSON array here..."></textarea>
+    </section>
+
+    <section>
+      <h2>Results</h2>
+      <div id="results"></div>
+    </section>
+  </div>
+
+  <script src="/app.js" type="module"></script>
+  <noscript>Please enable JavaScript.</noscript>
+</body>
+  
+</html>
+
+

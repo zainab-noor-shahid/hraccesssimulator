@@ -1,0 +1,16 @@
+:root { color-scheme: light dark; }
+body { font-family: system-ui, Arial, sans-serif; margin: 0; }
+.container { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+h1 { margin: 8px 0 16px; }
+section { margin: 16px 0; }
+textarea { width: 100%; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+button { padding: 8px 12px; margin-right: 8px; }
+button.secondary { background: transparent; border: 1px solid #888; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #4444; padding: 8px; text-align: left; }
+.granted { color: #118811; font-weight: 600; }
+.denied { color: #bb1111; font-weight: 600; }
+.controls { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.file-input { display: flex; flex-direction: column; gap: 6px; }
+
+
